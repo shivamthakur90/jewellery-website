@@ -1,0 +1,316 @@
+const massageServices = [
+  {
+    name: 'Swedish Massage',
+    slug: 'swedish-massage',
+    image: 'https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=900&q=80',
+    excerpt: 'Calming, flowing therapy designed to ease tension and restore balance.',
+    details: 'Swedish massage uses gentle, long strokes, kneading, and circular movements to relax muscles and improve circulation. Ideal for first-time clients and anyone seeking deep relaxation, it helps reduce stress, improve posture, and soothe overall muscle tension.',
+    benefits: [
+      'Improves circulation and oxygen flow',
+      'Promotes physical and mental relaxation',
+      'Helps release muscle tension',
+    ],
+    whatToExpect: [
+      'A calming, rhythmic treatment',
+      'Focused attention on your comfort',
+      'A warm, restorative finish',
+    ],
+    idealFor: [
+      'Guests new to massage',
+      'Clients feeling fatigued or stressed',
+      'Anyone who wants gentle relaxation',
+    ],
+    pricing: [
+      { duration: '60 minutes', price: '$95' },
+      { duration: '90 minutes', price: '$130' },
+      { duration: '120 minutes', price: '$165' },
+    ],
+  },
+  {
+    name: 'Deep Tissue Massage',
+    slug: 'deep-tissue-massage',
+    image: 'https://images.unsplash.com/photo-1519699047748-de8e0b8b5f5b?auto=format&fit=crop&w=900&q=80',
+    excerpt: 'Powerful muscle release for stubborn knots and chronic tension.',
+    details: 'Deep tissue massage applies sustained pressure and slow strokes to reach deeper muscle layers. This treatment is ideal for clients with chronic pain, tightness, or injury recovery needs. It helps break down scar tissue, improve flexibility, and relieve deep-set stress.',
+    benefits: [
+      'Reduces chronic muscle tension',
+      'Improves flexibility and mobility',
+      'Eases back, neck, and shoulder pain',
+    ],
+    whatToExpect: [
+      'Firm pressure with focused strokes',
+      'Deep muscle release in target areas',
+      'Restorative recovery support',
+    ],
+    idealFor: [
+      'Clients with chronic soreness',
+      'Athletes in recovery',
+      'Those seeking deep muscular relief',
+    ],
+    pricing: [
+      { duration: '60 minutes', price: '$115' },
+      { duration: '90 minutes', price: '$150' },
+      { duration: '120 minutes', price: '$190' },
+    ],
+  },
+  {
+    name: 'Sports Massage',
+    slug: 'sports-massage',
+    image: 'https://images.unsplash.com/photo-1556228724-4f4f22d7a4f5?auto=format&fit=crop&w=900&q=80',
+    excerpt: 'Dynamic recovery therapy for athletes and active lifestyles.',
+    details: 'Sports massage focuses on areas of the body that are overused or stressed from repetitive and often aggressive movements. It helps improve performance, prevent injury, and speed recovery through targeted stretching and muscle manipulation.',
+    benefits: [
+      'Speeds muscle recovery after exercise',
+      'Reduces risk of injury',
+      'Enhances flexibility and endurance',
+    ],
+    whatToExpect: [
+      'Targeted muscle therapy and stretching',
+      'Movement guidance and recovery tips',
+      'A renewed sense of readiness',
+    ],
+    idealFor: [
+      'Athletes and active individuals',
+      'People training for competition',
+      'Anyone who needs fast recovery',
+    ],
+    pricing: [
+      { duration: '60 minutes', price: '$105' },
+      { duration: '90 minutes', price: '$140' },
+    ],
+  },
+  {
+    name: 'Physiotherapy Massage',
+    slug: 'physiotherapy-massage',
+    image: 'https://images.unsplash.com/photo-1584467735870-2bb0482a4c37?auto=format&fit=crop&w=900&q=80',
+    excerpt: 'Therapeutic work that supports rehabilitative recovery and mobility.',
+    details: 'Physiotherapy massage uses clinical techniques to support injury rehabilitation and improve joint function. It helps reduce pain, restore movement, and build strength through carefully guided manual therapy.',
+    benefits: [
+      'Boosts rehabilitation progress',
+      'Improves joint mobility',
+      'Relieves pain from injury or strain',
+    ],
+    whatToExpect: [
+      'A guided assessment and healing plan',
+      'Focused manual therapy in sensitive areas',
+      'A recovery-centered session',
+    ],
+    idealFor: [
+      'Rehab patients',
+      'People with limited mobility',
+      'Those recovering from injury',
+    ],
+    pricing: [
+      { duration: '60 minutes', price: '$110' },
+      { duration: '90 minutes', price: '$150' },
+    ],
+  },
+  {
+    name: 'Thai Massage',
+    slug: 'thai-massage',
+    image: 'https://images.unsplash.com/photo-1513149739851-50f01dfcbd76?auto=format&fit=crop&w=900&q=80',
+    excerpt: 'Stretching and rhythmical pressure for energy flow and flexibility.',
+    details: 'Thai massage blends gentle pressure with assisted stretching to open joints and improve energy flow. Performed fully clothed, it is perfect for clients seeking a revitalizing experience that also enhances mobility and balance.',
+    benefits: [
+      'Increases flexibility and range of motion',
+      'Supports energy balance and circulation',
+      'Promotes gentle joint support',
+    ],
+    whatToExpect: [
+      'Assisted stretches and rhythmic pressure',
+      'Deep mobility work with calming pacing',
+      'A revitalized feeling after the session',
+    ],
+    idealFor: [
+      'Clients seeking energy renewal',
+      'Those with tight joints',
+      'Anyone wanting a dynamic massage',
+    ],
+    pricing: [
+      { duration: '75 minutes', price: '$120' },
+      { duration: '105 minutes', price: '$155' },
+    ],
+  },
+  {
+    name: 'Ayurvedic Massage',
+    slug: 'ayurvedic-massage',
+    image: 'https://images.unsplash.com/photo-1524499982521-1ffd58dd89ea?auto=format&fit=crop&w=900&q=80',
+    excerpt: 'Traditional oil therapy for detox, balance, and deep calm.',
+    details: 'Ayurvedic massage uses warm herbal oils and rhythmic strokes to restore the body’s natural balance. It is excellent for detoxification, calming the nervous system, and nourishing the skin for a luxurious, grounding experience.',
+    benefits: [
+      'Detoxifies and nourishes skin',
+      'Calms the nervous system',
+      'Restores body-mind balance',
+    ],
+    whatToExpect: [
+      'Warm oil application and soothing strokes',
+      'A deeply relaxing and cleansing session',
+      'A balanced, grounded finish',
+    ],
+    idealFor: [
+      'Those needing stress release',
+      'Guests looking for detox',
+      'Fans of holistic therapies',
+    ],
+    pricing: [
+      { duration: '60 minutes', price: '$110' },
+      { duration: '90 minutes', price: '$145' },
+    ],
+  },
+  {
+    name: 'Hot Stone Massage',
+    slug: 'hot-stone-massage',
+    image: 'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=80',
+    excerpt: 'Warm stone precision to release tension and soothe sore muscles.',
+    details: 'Hot stone massage combines heated stones with expert massage strokes to loosen tight muscles and increase circulation. The warm stones penetrate deeply, helping you relax faster and experience a profound sense of comfort.',
+    benefits: [
+      'Releases stubborn muscle tightness',
+      'Improves circulation and relaxation',
+      'Creates a deeply calming warmth',
+    ],
+    whatToExpect: [
+      'Warm stones placed along tension points',
+      'Gentle, soothing pressure',
+      'A deeply relaxing body experience',
+    ],
+    idealFor: [
+      'Those with stiff muscles',
+      'People needing deep relaxation',
+      'Guests who enjoy warm therapy',
+    ],
+    pricing: [
+      { duration: '75 minutes', price: '$120' },
+      { duration: '90 minutes', price: '$160' },
+    ],
+  },
+  {
+    name: 'Prenatal Massage',
+    slug: 'prenatal-massage',
+    image: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=900&q=80',
+    excerpt: 'Calming, safe therapy for expectant mothers to reduce discomfort.',
+    details: 'Prenatal massage offers gentle, supportive therapy to ease back pain, swelling, and muscle tension during pregnancy. Our therapists use specialized positioning and gentle techniques to keep both mother and baby comfortable.',
+    benefits: [
+      'Reduces pregnancy-related discomfort',
+      'Improves circulation and relaxation',
+      'Supports emotional balance',
+    ],
+    whatToExpect: [
+      'Gentle, supportive bodywork',
+      'Specialized positioning for comfort',
+      'A nurturing, calm environment',
+    ],
+    idealFor: [
+      'Expectant mothers',
+      'Women in the second or third trimester',
+      'Those seeking pregnancy comfort',
+    ],
+    pricing: [
+      { duration: '60 minutes', price: '$100' },
+      { duration: '90 minutes', price: '$135' },
+    ],
+  },
+  {
+    name: 'Lymphatic Drainage Massage',
+    slug: 'lymphatic-drainage-massage',
+    image: 'https://images.unsplash.com/photo-1526134095128-3f918b7c8779?auto=format&fit=crop&w=900&q=80',
+    excerpt: 'Light, rhythmic therapy that boosts circulation and reduces swelling.',
+    details: 'Lymphatic drainage massage uses gentle, rhythmic strokes to stimulate the lymphatic system and help the body eliminate toxins. It promotes healthy circulation, reduces fluid retention, and supports post-surgical recovery.',
+    benefits: [
+      'Reduces swelling and fluid retention',
+      'Supports immune system function',
+      'Refreshes and detoxifies the body',
+    ],
+    whatToExpect: [
+      'Gentle, flowing pressure',
+      'Relaxed, rhythmic movement',
+      'A refreshed and lighter feeling',
+    ],
+    idealFor: [
+      'Clients recovering from surgery',
+      'Those with fluid retention',
+      'Anyone seeking detox support',
+    ],
+    pricing: [
+      { duration: '60 minutes', price: '$95' },
+      { duration: '90 minutes', price: '$135' },
+    ],
+  },
+  {
+    name: 'Shiatsu Massage',
+    slug: 'shiatsu-massage',
+    image: 'https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?auto=format&fit=crop&w=900&q=80',
+    excerpt: 'Pressure-point balance for deep energy and tension relief.',
+    details: 'Shiatsu massage blends firm pressure with gentle stretching to support balance and relieve muscle tension. This traditional Japanese therapy works along energy meridians to restore harmony and reduce stress.',
+    benefits: [
+      'Balances the body’s energy flow',
+      'Releases tension from key muscle groups',
+      'Improves overall well-being',
+    ],
+    whatToExpect: [
+      'Targeted pressure on key points',
+      'Relaxing stretches and balance work',
+      'A calming, centered finish',
+    ],
+    idealFor: [
+      'Anyone with stress or tension',
+      'Those seeking energy balance',
+      'Clients open to traditional therapy',
+    ],
+    pricing: [
+      { duration: '60 minutes', price: '$100' },
+      { duration: '75 minutes', price: '$130' },
+    ],
+  },
+  {
+    name: 'Reflexology',
+    slug: 'reflexology',
+    image: 'https://images.unsplash.com/photo-1519837551780-910d4ac5b0b9?auto=format&fit=crop&w=900&q=80',
+    excerpt: 'Foot and hand therapy to rejuvenate the whole body.',
+    details: 'Reflexology applies gentle pressure to reflex points on the feet and hands that correspond to different body systems. It helps relieve stress, improve circulation, and support overall wellness through targeted relaxation.',
+    benefits: [
+      'Eases tension in the nervous system',
+      'Improves circulation and balance',
+      'Promotes relaxation and stress relief',
+    ],
+    whatToExpect: [
+      'Targeted pressure on reflex points',
+      'Calming hand and foot therapy',
+      'A lighter, more energized sensation',
+    ],
+    idealFor: [
+      'Guests seeking gentle care',
+      'People with stress or fatigue',
+      'Those who enjoy foot therapy',
+    ],
+    pricing: [
+      { duration: '45 minutes', price: '$75' },
+      { duration: '60 minutes', price: '$105' },
+    ],
+  },
+  {
+    name: 'Clinical & Medical Massage',
+    slug: 'clinical-medical-massage',
+    image: 'https://images.unsplash.com/photo-1515280059330-2f28fbd38b71?auto=format&fit=crop&w=900&q=80',
+    excerpt: 'Precise therapeutic care for recovery and orthopedic support.',
+    details: 'Clinical and medical massage blends evidence-based manual therapy with targeted assessment to address injury, pain, and mobility issues. It is ideal for clients recovering from accidents, surgery, or chronic musculoskeletal conditions.',
+    benefits: [
+      'Supports injury recovery and rehabilitation',
+      'Improves joint mobility and function',
+      'Reduces chronic pain and discomfort',
+    ],
+    whatToExpect: [
+      'A clear therapeutic treatment plan',
+      'Focused work on injured areas',
+      'Support for your long-term recovery goals',
+    ],
+    idealFor: [
+      'Clients recovering from injury',
+      'Those with chronic pain',
+      'Anyone needing orthopedic support',
+    ],
+    pricing: [
+      { duration: '60 minutes', price: '$115' },
+      { duration: '90 minutes', price: '$150' },
+    ],
+  },
+];

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Massage Malish | Wellness & Recovery</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <div id="header-placeholder"></div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Holistic Massage Therapy</span>
+          <h1>Reconnect your body, restore your energy, and relax deeply.</h1>
+          <p>Massage Malish offers professional massage care across Swedish, Thai, Ayurvedic, physiotherapy, sports recovery, prenatal and more. We design every session for your comfort, recovery, and wellness.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#booking">Book Now</a>
+            <a class="btn btn-secondary" href="#services">Explore Services</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="images/hero-image.svg" alt="Luxury massage environment" />
+          <div class="hero-card">
+            <h2>Signature Wellness Experience</h2>
+            <p>Deep relaxation, pain relief, and personalised care for every body.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="overview container">
+      <div class="overview-item">
+        <h3>Trusted Therapists</h3>
+        <p>Certified professionals with experience in medical and spa massage care.</p>
+      </div>
+      <div class="overview-item">
+        <h3>Complete Service Menu</h3>
+        <p>From sports recovery to prenatal comfort, we support your unique needs.</p>
+      </div>
+      <div class="overview-item">
+        <h3>Relaxation Guaranteed</h3>
+        <p>Warm, calming treatment spaces with hygiene-first therapy standards.</p>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span>Our Services</span>
+          <h2>Massage treatments designed for healing and recovery</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <a href="service-detail.html?service=swedish-massage">
+              <div class="service-card-image"><img src="images/swedish massage.jpg" alt="Swedish Massage" /></div>
+              <div class="service-card-copy">
+                <h3>Swedish Massage</h3>
+                <p>Gentle long strokes and kneading reduce tension while promoting deep calm.</p>
+                <span class="service-price">From $95</span>
+              </div>
+            </a>
+          </article>
+          <article class="service-card">
+            <a href="service-detail.html?service=deep-tissue-massage">
+              <div class="service-card-image"><img src="images/deep tissue massage.jpg" alt="Deep Tissue Massage" /></div>
+              <div class="service-card-copy">
+                <h3>Deep Tissue Massage</h3>
+                <p>Targeted pressure eases chronic muscle tightness and supports recovery.</p>
+                <span class="service-price">From $115</span>
+              </div>
+            </a>
+          </article>
+          <article class="service-card">
+            <a href="service-detail.html?service=sports-massage">
+              <div class="service-card-image"><img src="images/sports massage.jpg" alt="Sports Massage" /></div>
+              <div class="service-card-copy">
+                <h3>Sports Massage</h3>
+                <p>Designed for athletes, this therapy speeds recovery and enhances mobility.</p>
+                <span class="service-price">From $105</span>
+              </div>
+            </a>
+          </article>
+          <article class="service-card">
+            <a href="service-detail.html?service=physiotherapy-massage">
+              <div class="service-card-image"><img src="images/physiotherapy massage.jpg" alt="Physiotherapy Massage" /></div>
+              <div class="service-card-copy">
+                <h3>Physiotherapy Massage</h3>
+                <p>Therapeutic work paired with rehabilitation techniques for improved mobility.</p>
+                <span class="service-price">From $110</span>
+              </div>
+            </a>
+          </article>
+          <article class="service-card">
+            <a href="service-detail.html?service=thai-massage">
+              <div class="service-card-image"><img src="images/thai massage.jpg" alt="Thai Massage" /></div>
+              <div class="service-card-copy">
+                <h3>Thai Massage</h3>
+                <p>Dynamic stretch therapy that opens joints and restores energy flow.</p>
+                <span class="service-price">From $120</span>
+              </div>
+            </a>
+          </article>
+          <article class="service-card">
+            <a href="service-detail.html?service=ayurvedic-massage">
+              <div class="service-card-image"><img src="images/ayurvedic massage.jpg" alt="Ayurvedic Massage" /></div>
+              <div class="service-card-copy">
+                <h3>Ayurvedic Massage</h3>
+                <p>Warm oil therapy designed to detoxify, soothe, and balance your body.</p>
+                <span class="service-price">From $110</span>
+              </div>
+            </a>
+          </article>
+          <article class="service-card">
+            <a href="service-detail.html?service=hot-stone-massage">
+              <div class="service-card-image"><img src="images/host stone massage.jpg" alt="Hot Stone Massage" /></div>
+              <div class="service-card-copy">
+                <h3>Hot Stone Massage</h3>
+                <p>Heated stones melt muscle tension and deliver deep warmth and relaxation.</p>
+                <span class="service-price">From $120</span>
+              </div>
+            </a>
+          </article>
+          <article class="service-card">
+            <a href="service-detail.html?service=prenatal-massage">
+              <div class="service-card-image"><img src="images/prenatal massage.jpg" alt="Prenatal Massage" /></div>
+              <div class="service-card-copy">
+                <h3>Prenatal Massage</h3>
+                <p>Gentle, supportive therapy for expectant mothers to ease pregnancy discomfort.</p>
+                <span class="service-price">From $100</span>
+              </div>
+            </a>
+          </article>
+          <article class="service-card">
+            <a href="service-detail.html?service=lymphatic-drainage-massage">
+              <div class="service-card-image"><img src="images/lymphatic drainage massage.jpg" alt="Lymphatic Drainage Massage" /></div>
+              <div class="service-card-copy">
+                <h3>Lymphatic Drainage Massage</h3>
+                <p>Light, rhythmic movement to reduce fluid buildup and refresh the body.</p>
+                <span class="service-price">From $95</span>
+              </div>
+            </a>
+          </article>
+          <article class="service-card">
+            <a href="service-detail.html?service=shiatsu-massage">
+              <div class="service-card-image"><img src="images/massage-1.svg" alt="Shiatsu Massage" /></div>
+              <div class="service-card-copy">
+                <h3>Shiatsu Massage</h3>
+                <p>Ancient pressure-point therapy that supports balance and circulation.</p>
+                <span class="service-price">From $100</span>
+              </div>
+            </a>
+          </article>
+          <article class="service-card">
+            <a href="service-detail.html?service=reflexology">
+              <div class="service-card-image"><img src="images/massage-2.svg" alt="Reflexology" /></div>
+              <div class="service-card-copy">
+                <h3>Reflexology</h3>
+                <p>Foot and hand therapy to stimulate energy pathways and total-body wellness.</p>
+                <span class="service-price">From $75</span>
+              </div>
+            </a>
+          </article>
+          <article class="service-card">
+            <a href="service-detail.html?service=clinical-medical-massage">
+              <div class="service-card-image"><img src="images/massage-3.svg" alt="Clinical &amp; Medical Massage" /></div>
+              <div class="service-card-copy">
+                <h3>Clinical &amp; Medical Massage</h3>
+                <p>Precision massage for injury recovery, orthopedic support, and rehabilitation.</p>
+                <span class="service-price">From $115</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section specialties" id="specialties">
+      <div class="container">
+        <div class="section-header">
+          <span>Special Services</span>
+          <h2>Additional therapies for targeted relief</h2>
+        </div>
+        <div class="specialty-grid">
+          <div class="specialty-card">
+            <h3>Trigger Point Massage</h3>
+            <p>Release muscle knots and restore range of motion.</p>
+          </div>
+          <div class="specialty-card">
+            <h3>Dry Massage</h3>
+            <p>Effective hands-only therapy for surface tension release.</p>
+          </div>
+          <div class="specialty-card">
+            <h3>Oil Massage</h3>
+            <p>SOothing glide therapy with premium oils for skin and muscle wellness.</p>
+          </div>
+          <div class="specialty-card">
+            <h3>Abhyanga & Kerala Massage</h3>
+            <p>Ayurvedic rituals designed for deep nourishment and grounding.</p>
+          </div>
+          <div class="specialty-card">
+            <h3>Balinese & Indonesian Massage</h3>
+            <p>Exotic fusion treatments to restore body balance and calm.</p>
+          </div>
+          <div class="specialty-card">
+            <h3>Rehabilitation & Orthopedic Massage</h3>
+            <p>Precision care for recovery after injury or surgery.</p>
+          </div>
+          <div class="specialty-card">
+            <h3>Head, Neck & Shoulders</h3>
+            <p>Release tension from the most stressed areas after long days.</p>
+          </div>
+          <div class="specialty-card">
+            <h3>Foot, Leg & Spine Therapy</h3>
+            <p>Targeted support for posture, comfort, and mobility.</p>
+          </div>
+          <div class="specialty-card">
+            <h3>Acupressure & Cupping</h3>
+            <p>Traditional techniques that ease pain and restore energy flow.</p>
+          </div>
+          <div class="specialty-card">
+            <h3>Stress Relief & Relaxation</h3>
+            <p>Calming sessions for mental wellness and total body release.</p>
+          </div>
+          <div class="specialty-card">
+            <h3>Hydrotherapy & Vibration Massage</h3>
+            <p>Innovative support treatments for recovery and comfort.</p>
+          </div>
+          <div class="specialty-card">
+            <h3>Muscle Recovery</h3>
+            <p>Regenerative therapy for athletes and active lifestyles.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div>
+          <span>About Massage Malish</span>
+          <h2>Focused wellness with compassionate massage care</h2>
+          <p>We blend modern therapy and traditional bodywork to deliver personalized massage sessions. Your comfort, safety, and results are our top priority.</p>
+          <ul class="about-list">
+            <li>Certified therapists with clinical and spa expertise</li>
+            <li>Personalised treatment plans for every appointment</li>
+            <li>Clean, relaxing environment designed for rest</li>
+          </ul>
+        </div>
+        <div class="about-highlight">
+          <h3>Why choose us?</h3>
+          <p>Our treatments are designed to help you: reduce pain, improve flexibility, calm stress, and recover faster. We welcome first-time visitors and returning clients with care packages built around your needs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking" id="booking">
+      <div class="container booking-grid">
+        <div>
+          <span>Book Your Session</span>
+          <h2>Schedule an appointment for wellness and recovery</h2>
+          <p>Choose your preferred massage, tell us your concerns, and book a time that fits your schedule. We’ll follow up to confirm the details.</p>
+          <div class="booking-details">
+            <div>
+              <strong>Hours</strong>
+              <p>Mon - Sat: 9am - 8pm</p>
+            </div>
+            <div>
+              <strong>Location</strong>
+              <p>Near downtown, serene therapy space</p>
+            </div>
+          </div>
+        </div>
+        <form class="booking-form" action="#" method="post">
+          <label>
+            Full Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Phone or Email
+            <input type="text" name="contact" placeholder="Phone or email" required />
+          </label>
+          <label>
+            Preferred Massage
+            <select name="service" required>
+              <option value="">Select service</option>
+              <option>Swedish Massage</option>
+              <option>Deep Tissue Massage</option>
+              <option>Sports Massage</option>
+              <option>Physiotherapy Massage</option>
+              <option>Thai Massage</option>
+              <option>Ayurvedic Massage</option>
+              <option>Hot Stone Massage</option>
+              <option>Prenatal Massage</option>
+              <option>Lymphatic Drainage Massage</option>
+              <option>Shiatsu Massage</option>
+              <option>Reflexology</option>
+              <option>Clinical &amp; Medical Massage</option>
+            </select>
+          </label>
+          <label>
+            Appointment Notes
+            <textarea name="notes" rows="4" placeholder="Tell us your goals or discomfort"></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Request Appointment</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <span>Get in Touch</span>
+          <h2>Questions? Ready to book? We're here to help.</h2>
+          <p>Reach out by phone, email, or via the booking form. We’ll respond promptly with availability and confirmation.</p>
+          <div class="contact-info">
+            <div>
+              <strong>Phone</strong>
+              <p>+1 (234) 567-8901</p>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <p>hello@massagemalish.com</p>
+            </div>
+            <div>
+              <strong>Address</strong>
+              <p>Downtown Wellness Street, Suite 12</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-map">
+          <div class="map-placeholder">
+            <p>Map placeholder</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span>Client Stories</span>
+          <h2>Real guests who felt renewed after their massage.</h2>
+        </div>
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <p>"The massage experience at Massage Malish was simply exceptional. The therapist understood exactly what my body needed."</p>
+            <strong>— Priya S.</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>"I left feeling lighter, more relaxed, and more energized than I have in months. The space itself feels luxurious and calm."</p>
+            <strong>— Aarav K.</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>"The therapist tailored the session to my needs and helped reduce pain in my neck and back. Wonderful attention to detail."</p>
+            <strong>— Neha T.</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section live-reviews" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span>Live Reviews</span>
+          <h2>Share your experience and see what others say</h2>
+        </div>
+        <div id="reviews-display"></div>
+        <form id="review-form">
+          <label>
+            Your Name
+            <input type="text" id="review-name" required />
+          </label>
+          <label>
+            Your Review
+            <textarea id="review-text" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Submit Review</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="service-data-full.js" defer></script>
+  <script src="script.js"></script>
+</body>
+</html>
